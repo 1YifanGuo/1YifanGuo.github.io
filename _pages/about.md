@@ -142,6 +142,15 @@ Wei Xu, Zhu Wang, Zhihui Ren, <span class="highlight-author">Yifan Guo</span>, Y
 Wei Xu, Zhu Wang, <span class="highlight-author">Yifan Guo</span>, Zhihui Ren, Yandi Xu, Bin Guo, Zhiwen Yu, Xingshe Zhou.
 </div>
 
+## 🧠 Large Language Model
+
+<div class="pub-item" onclick="window.open('https://www.sciencedirect.com/science/article/abs/pii/S1383762126003541', '_blank');" style="cursor: pointer;">
+<span class="badge">JSA 2026</span> 
+<span style="color: red; font-style: italic; font-weight: bold; font-size: 0.90em; vertical-align: middle;">(CCF-A)</span> <br>
+<em>TideKV: Delayed KV eviction via layer-wise chunked prefill for memory-efficient long-context LLM inference.</em> <br>
+Yu Wang, Zhu Wang, Ning Hu,  <span class="highlight-author">Yifan Guo</span>, Xiu Ma, Bin Guo, Zhiwen Yu.
+</div>
+
 <!-- # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
